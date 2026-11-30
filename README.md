@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://bhavayaggwal.github.io/Portfolio/">Portfolio</a> ·
+  <a href="https://bhavayaggarwal.in/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/bhavay-aggarwal2003/">LinkedIn</a> ·
   <a href="mailto:agg.bhavay@gmail.com">Email</a> ·
   <a href="https://bhavayaggwal.github.io/Portfolio/uploads/Bhavay_Aggarwal_Data_Science_Resume.docx">CV</a> ·
